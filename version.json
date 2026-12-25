@@ -1,7 +1,7 @@
 {
- "code": 607,
- "name": "1.3.3",
- "file": "lampa-ua-1.3.3.apk",
- "sha256": "4092eb0bd3b7a5de8f86c54f7a6e6293972ea94db6caa1419eb8263883f46613",
- "notes": "Нове джерело відео «Махно»"
+ "code": 608,
+ "name": "1.3.4",
+ "file": "lampa-ua-1.3.4.apk",
+ "sha256": "bdb21d2370cf90d55ab8ff02adb24bf177a5cb9b85a826b3065a08efa6de05ee",
+ "notes": "Виправлено сезони серіалів"
 }
