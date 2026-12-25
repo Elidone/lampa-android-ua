@@ -1,8 +1,8 @@
-# Lampa UA 1.3
+# Lampa UA 1.3.1
 
 Фільми, серіали та мультики українською для телевізорів і приставок на Android TV. Без реєстрації, працює одразу.
 
-**[Завантажити lampa-ua-1.3.apk](https://github.com/Elidone/lampa-android-ua/raw/main/lampa-ua-1.3.apk)**
+**[Завантажити lampa-ua-1.3.1.apk](https://github.com/Elidone/lampa-android-ua/raw/main/lampa-ua-1.3.1.apk)**
 
 - Вибір озвучки, сезону й серії у великому вікні
 - Наступна серія вмикається сама
